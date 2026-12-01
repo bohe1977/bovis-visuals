@@ -1,0 +1,2401 @@
+{
+  "config": {
+    "title": "강남역 맛집",
+    "description": "강남역 일반 추천 9곳과 보헤 추천 5곳. 메뉴·가격·거리로 비교합니다.",
+    "eyebrow": "GANGNAM STATION · FOOD GUIDE · 2026.12.01",
+    "intro": "<strong>강남역 2호선</strong> 기준 직선거리 <strong>650m 이내</strong>에서 점심·저녁 식당을 골랐습니다.",
+    "source": "SOURCE: 네이버 플레이스 등록 정보, 보헤 맛집, 카카오맵 강남역 좌표 · 2026-12-01 KST",
+    "notice": "두 탭의 거리는 강남역 2호선 지도 핀 기준 직선거리(10m 단위 반올림)입니다. 출구나 도보 동선에 따라 실제 이동 거리는 달라집니다. 메뉴·가격·영업시간은 방문 전 다시 확인하세요.",
+    "markerHelper": "강남역 2호선 기준 직선거리",
+    "distanceFilters": [
+      {
+        "value": "all",
+        "label": "전체"
+      },
+      {
+        "value": "200",
+        "label": "0~200m"
+      },
+      {
+        "value": "400",
+        "label": "200~400m"
+      },
+      {
+        "value": "650",
+        "label": "400~650m"
+      }
+    ]
+  },
+  "modeConfig": {
+    "general": {
+      "label": "일반 추천",
+      "radiusLabel": "≤ 650m",
+      "bestFor": "점심 또는 저녁",
+      "markerTitle": "강남역에서 가까운 순서",
+      "quickPicks": [
+        {
+          "title": "든든한 점심",
+          "venue": "서진식당",
+          "copy": "보쌈정식 12,000원, 제육김치찜 11,000원."
+        },
+        {
+          "title": "가까운 면 식사",
+          "venue": "남소관 우육도삭면",
+          "copy": "우육도삭면 11,000원, 수제 쇼마이 9,000원."
+        },
+        {
+          "title": "커리와 난",
+          "venue": "바바인디아",
+          "copy": "평일 점심에는 난과 커리를 곁들인 런치 A를 고를 수 있습니다."
+        }
+      ]
+    },
+    "bohe": {
+      "label": "보헤 추천",
+      "radiusLabel": "≤ 650m",
+      "bestFor": "점심 또는 저녁",
+      "markerTitle": "강남역에서 가까운 순서",
+      "quickPicks": [
+        {
+          "title": "가까운 일식",
+          "venue": "스시산원 반주헌",
+          "copy": "온우동·초밥 정식 24,000원, 스페셜 카이센동 38,000원."
+        },
+        {
+          "title": "라멘 한 끼",
+          "venue": "왓쇼이켄",
+          "copy": "쇼유라멘 10,000원, 미소라멘 10,500원."
+        },
+        {
+          "title": "갈비 코스·솥밥",
+          "venue": "동화고옥 The ROOM 강남점",
+          "copy": "금란 갈비 코스 99,000원, 평일 점심 불고기 솥밥 특선 39,000원."
+        }
+      ]
+    }
+  },
+  "general": [
+    {
+      "name": "남소관 우육도삭면",
+      "markerLabel": "남소관",
+      "distance": 180,
+      "category": "중식",
+      "kind": "중식",
+      "signal": "방문자 3,404 · 블로그 2,983",
+      "address": "서울 강남구 테헤란로1길 19 1·2층",
+      "menuEvidence": [
+        {
+          "display": "우육도삭면",
+          "source": "우육도삭면",
+          "sourceType": "대표",
+          "kind": "food",
+          "price": "11,000원"
+        },
+        {
+          "display": "쇼마이",
+          "source": "쇼마이(수제딤섬)",
+          "sourceType": "대표",
+          "kind": "food",
+          "price": "9,000원"
+        },
+        {
+          "display": "꿔바로우",
+          "source": "꿔바로우",
+          "sourceType": "대표",
+          "kind": "food",
+          "price": "19,000원"
+        }
+      ],
+      "reason": "우육도삭면을 한 그릇 먹거나, 여럿이면 딤섬과 꿔바로우를 곁들일 때.",
+      "rationale": "우육도삭면 11,000원, 쇼마이 9,000원, 꿔바로우 19,000원.",
+      "searchQuery": "남소관 우육도삭면",
+      "naverPlaceId": "1812494362",
+      "placeUrl": "https://m.place.naver.com/restaurant/1812494362/home",
+      "fullAddress": "서울 강남구 테헤란로1길 19 1층 2층 남소관 우육도삭면",
+      "coordinates": {
+        "lat": 37.4996761,
+        "lng": 127.0275762
+      },
+      "hours": {
+        "observed_status": "곧 영업 시작 · 11:00에 영업 시작",
+        "weekly": [
+          {
+            "day": "매일",
+            "businessHours": {
+              "start": "11:00",
+              "end": "22:20"
+            },
+            "breakHours": null,
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "type": "영업시간",
+                "time": "22:00"
+              }
+            ],
+            "showEndsNextDay": false
+          }
+        ],
+        "weekly_display": "매일 11:00–22:20 · 라스트오더 22:00",
+        "upcoming_irregular_closures": [],
+        "schedule_name": "기본"
+      },
+      "color": "#2365cc"
+    },
+    {
+      "name": "차슈밍",
+      "markerLabel": "차슈밍",
+      "distance": 190,
+      "category": "중식",
+      "kind": "중식",
+      "signal": "방문자 1,331 · 블로그 1,127",
+      "address": "서울 강남구 강남대로94길 21",
+      "menuEvidence": [
+        {
+          "display": "간짜장",
+          "source": "간짜장",
+          "sourceType": "등록",
+          "kind": "food",
+          "price": "9,500원"
+        },
+        {
+          "display": "차돌짬뽕",
+          "source": "차돌짬뽕",
+          "sourceType": "등록",
+          "kind": "food",
+          "price": "13,000원"
+        },
+        {
+          "display": "옛날볶음밥",
+          "source": "옛날볶음밥",
+          "sourceType": "등록",
+          "kind": "food",
+          "price": "10,000원"
+        }
+      ],
+      "reason": "간짜장이나 짬뽕을 먹거나, 여러 명이 중국 요리를 함께 주문할 때.",
+      "rationale": "간짜장 9,500원, 차돌짬뽕 13,000원.",
+      "searchQuery": "차슈밍 강남역",
+      "naverPlaceId": "18400193",
+      "placeUrl": "https://m.place.naver.com/restaurant/18400193/home",
+      "fullAddress": "서울 강남구 강남대로94길 21",
+      "coordinates": {
+        "lat": 37.4996727,
+        "lng": 127.0289394
+      },
+      "hours": {
+        "observed_status": "곧 영업 시작 · 11:00에 영업 시작",
+        "weekly": [
+          {
+            "day": "화",
+            "businessHours": {
+              "start": "11:00",
+              "end": "23:00"
+            },
+            "breakHours": null,
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "수",
+            "businessHours": {
+              "start": "11:00",
+              "end": "23:00"
+            },
+            "breakHours": null,
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "목",
+            "businessHours": {
+              "start": "11:00",
+              "end": "23:00"
+            },
+            "breakHours": null,
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "금",
+            "businessHours": {
+              "start": "11:00",
+              "end": "23:00"
+            },
+            "breakHours": null,
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "토",
+            "businessHours": {
+              "start": "11:00",
+              "end": "22:30"
+            },
+            "breakHours": [
+              {
+                "start": "15:30",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "일",
+            "businessHours": {
+              "start": "11:00",
+              "end": "22:30"
+            },
+            "breakHours": [
+              {
+                "start": "15:30",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "월",
+            "businessHours": {
+              "start": "11:00",
+              "end": "23:00"
+            },
+            "breakHours": null,
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          }
+        ],
+        "weekly_display": "월·화·수·목·금 11:00–23:00 / 토·일 11:00–22:30 · 휴게 15:30–17:00",
+        "upcoming_irregular_closures": [],
+        "schedule_name": "기본"
+      },
+      "color": "#dc6b35"
+    },
+    {
+      "name": "고메스시",
+      "markerLabel": "고메스시",
+      "distance": 220,
+      "category": "초밥",
+      "kind": "초밥",
+      "signal": "방문자 1,772 · 블로그 876",
+      "address": "서울 강남구 테헤란로1길 26 2층",
+      "menuEvidence": [
+        {
+          "display": "런치초밥",
+          "source": "런치초밥세트(10ps)",
+          "sourceType": "대표",
+          "kind": "food",
+          "price": "9,500원"
+        },
+        {
+          "display": "모듬초밥",
+          "source": "모듬초밥세트(10ps)",
+          "sourceType": "대표",
+          "kind": "food",
+          "price": "13,000원"
+        },
+        {
+          "display": "고메초밥",
+          "source": "고메초밥세트(12ps)",
+          "sourceType": "대표",
+          "kind": "food",
+          "price": "17,000원"
+        }
+      ],
+      "reason": "점심에는 런치초밥, 그 외에는 모듬이나 고메초밥 세트를 고를 때.",
+      "rationale": "런치초밥 10피스 9,500원, 모듬초밥 10피스 13,000원.",
+      "searchQuery": "고메스시 강남역",
+      "naverPlaceId": "1614079046",
+      "placeUrl": "https://m.place.naver.com/restaurant/1614079046/home",
+      "fullAddress": "서울 강남구 테헤란로1길 26 2층 고메스시",
+      "coordinates": {
+        "lat": 37.5000211,
+        "lng": 127.0276928
+      },
+      "hours": {
+        "observed_status": "곧 영업 시작 · 11:00에 영업 시작",
+        "weekly": [
+          {
+            "day": "화",
+            "businessHours": {
+              "start": "11:00",
+              "end": "22:00"
+            },
+            "breakHours": [
+              {
+                "start": "15:30",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "수",
+            "businessHours": {
+              "start": "11:00",
+              "end": "22:00"
+            },
+            "breakHours": [
+              {
+                "start": "15:30",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "목",
+            "businessHours": {
+              "start": "11:00",
+              "end": "22:00"
+            },
+            "breakHours": [
+              {
+                "start": "15:30",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "금",
+            "businessHours": {
+              "start": "11:00",
+              "end": "22:00"
+            },
+            "breakHours": [
+              {
+                "start": "15:30",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "토",
+            "businessHours": {
+              "start": "11:00",
+              "end": "22:00"
+            },
+            "breakHours": [],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "일",
+            "businessHours": {
+              "start": "11:00",
+              "end": "22:00"
+            },
+            "breakHours": [],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "월",
+            "businessHours": {
+              "start": "11:00",
+              "end": "22:00"
+            },
+            "breakHours": [
+              {
+                "start": "15:30",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          }
+        ],
+        "weekly_display": "월·화·수·목·금 11:00–22:00 · 휴게 15:30–17:00 / 토·일 11:00–22:00",
+        "upcoming_irregular_closures": [],
+        "schedule_name": ""
+      },
+      "color": "#168b72"
+    },
+    {
+      "name": "우동명가 기리야마본진",
+      "markerLabel": "기리야마본진",
+      "distance": 240,
+      "category": "우동",
+      "kind": "우동",
+      "signal": "방문자 2,850 · 블로그 1,063",
+      "address": "서울 강남구 강남대로84길 23 지하1층",
+      "menuEvidence": [
+        {
+          "display": "디너코스",
+          "source": "기리야마 디너코스(room only)",
+          "sourceType": "대표",
+          "kind": "food",
+          "price": "77,000원"
+        },
+        {
+          "display": "왕새우자루우동",
+          "source": "왕새우뎀푸라 자루우동",
+          "sourceType": "등록",
+          "kind": "food",
+          "price": "18,000원"
+        },
+        {
+          "display": "스키야키나베우동",
+          "source": "스키야키나베우동",
+          "sourceType": "등록",
+          "kind": "food",
+          "price": "16,000원"
+        }
+      ],
+      "reason": "차가운 자루우동과 따뜻한 나베우동 중 취향에 맞춰 고를 때.",
+      "rationale": "왕새우 자루우동 18,000원, 스키야키나베우동 16,000원.",
+      "searchQuery": "우동명가 기리야마본진 강남역",
+      "naverPlaceId": "31068331",
+      "placeUrl": "https://m.place.naver.com/restaurant/31068331/home",
+      "fullAddress": "서울 강남구 강남대로84길 23 한라클래식 지하1층",
+      "coordinates": {
+        "lat": 37.497127,
+        "lng": 127.0304175
+      },
+      "hours": {
+        "observed_status": "영업 전 · 11:30에 영업 시작",
+        "weekly": [
+          {
+            "day": "화",
+            "businessHours": {
+              "start": "11:30",
+              "end": "21:30"
+            },
+            "breakHours": [
+              {
+                "start": "14:30",
+                "end": "17:30"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "type": "휴게시간",
+                "time": "14:00"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "day": "수",
+            "businessHours": {
+              "start": "11:30",
+              "end": "21:30"
+            },
+            "breakHours": [
+              {
+                "start": "14:30",
+                "end": "17:30"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "type": "휴게시간",
+                "time": "14:00"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "day": "목",
+            "businessHours": {
+              "start": "11:30",
+              "end": "21:30"
+            },
+            "breakHours": [
+              {
+                "start": "14:30",
+                "end": "17:30"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "type": "휴게시간",
+                "time": "14:00"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "day": "금",
+            "businessHours": {
+              "start": "11:30",
+              "end": "21:30"
+            },
+            "breakHours": [
+              {
+                "start": "14:30",
+                "end": "17:30"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "type": "휴게시간",
+                "time": "14:00"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "day": "토",
+            "businessHours": {
+              "start": "12:00",
+              "end": "21:00"
+            },
+            "breakHours": [
+              {
+                "start": "15:00",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "type": "휴게시간",
+                "time": "14:30"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "day": "일",
+            "businessHours": null,
+            "breakHours": null,
+            "description": "정기휴무 (매주 일요일)",
+            "lastOrderTimes": null,
+            "showEndsNextDay": null
+          },
+          {
+            "day": "월",
+            "businessHours": {
+              "start": "11:30",
+              "end": "21:30"
+            },
+            "breakHours": [
+              {
+                "start": "14:30",
+                "end": "17:30"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "type": "휴게시간",
+                "time": "14:00"
+              }
+            ],
+            "showEndsNextDay": false
+          }
+        ],
+        "weekly_display": "월·화·수·목·금 11:30–21:30 · 휴게 14:30–17:30 · 휴게 전 주문 14:00 / 토 12:00–21:00 · 휴게 15:00–17:00 · 휴게 전 주문 14:30 / 일 정기휴무 (매주 일요일)",
+        "upcoming_irregular_closures": [],
+        "schedule_name": "기본"
+      },
+      "color": "#8b5cf6"
+    },
+    {
+      "name": "서진식당",
+      "markerLabel": "서진식당",
+      "distance": 280,
+      "category": "한식",
+      "kind": "한식",
+      "signal": "방문자 551 · 블로그 299",
+      "address": "서울 강남구 강남대로84길 33 지하115호",
+      "menuEvidence": [
+        {
+          "display": "보쌈정식",
+          "source": "보쌈정식",
+          "sourceType": "등록",
+          "kind": "food",
+          "price": "12,000원"
+        },
+        {
+          "display": "제육김치찜",
+          "source": "제육김치찜",
+          "sourceType": "등록",
+          "kind": "food",
+          "price": "11,000원"
+        },
+        {
+          "display": "순두부찌개+보쌈",
+          "source": "순두부찌개+보쌈",
+          "sourceType": "등록",
+          "kind": "food",
+          "price": "11,000원"
+        }
+      ],
+      "reason": "정식이나 김치찜으로 한 끼 먹을 때. 일요일은 쉽니다.",
+      "rationale": "보쌈정식 12,000원, 제육김치찜·순두부찌개와 보쌈 각 11,000원.",
+      "searchQuery": "서진식당 강남역",
+      "naverPlaceId": "34807654",
+      "placeUrl": "https://m.place.naver.com/restaurant/34807654/home",
+      "fullAddress": "서울 강남구 강남대로84길 33 지하115호",
+      "coordinates": {
+        "lat": 37.4975461,
+        "lng": 127.0310934
+      },
+      "hours": {
+        "observed_status": "영업 중 · 14:30에 라스트오더",
+        "weekly": [
+          {
+            "day": "화",
+            "businessHours": {
+              "start": "10:00",
+              "end": "20:00"
+            },
+            "breakHours": [
+              {
+                "start": "15:00",
+                "end": "16:30"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "type": "휴게시간",
+                "time": "14:30"
+              },
+              {
+                "type": "영업시간",
+                "time": "19:30"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "day": "수",
+            "businessHours": {
+              "start": "10:00",
+              "end": "20:00"
+            },
+            "breakHours": [
+              {
+                "start": "15:00",
+                "end": "16:30"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "type": "휴게시간",
+                "time": "14:30"
+              },
+              {
+                "type": "영업시간",
+                "time": "19:30"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "day": "목",
+            "businessHours": {
+              "start": "10:00",
+              "end": "20:00"
+            },
+            "breakHours": [
+              {
+                "start": "15:00",
+                "end": "16:30"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "type": "휴게시간",
+                "time": "14:30"
+              },
+              {
+                "type": "영업시간",
+                "time": "19:30"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "day": "금",
+            "businessHours": {
+              "start": "10:00",
+              "end": "20:00"
+            },
+            "breakHours": [
+              {
+                "start": "15:00",
+                "end": "16:30"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "type": "휴게시간",
+                "time": "14:30"
+              },
+              {
+                "type": "영업시간",
+                "time": "19:30"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "day": "토",
+            "businessHours": null,
+            "breakHours": null,
+            "description": "정기휴무 (매주 토요일)",
+            "lastOrderTimes": null,
+            "showEndsNextDay": null
+          },
+          {
+            "day": "일",
+            "businessHours": null,
+            "breakHours": null,
+            "description": "정기휴무 (매주 일요일)",
+            "lastOrderTimes": null,
+            "showEndsNextDay": null
+          },
+          {
+            "day": "월",
+            "businessHours": {
+              "start": "10:00",
+              "end": "20:00"
+            },
+            "breakHours": [
+              {
+                "start": "15:00",
+                "end": "16:30"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "type": "휴게시간",
+                "time": "14:30"
+              },
+              {
+                "type": "영업시간",
+                "time": "19:30"
+              }
+            ],
+            "showEndsNextDay": false
+          }
+        ],
+        "weekly_display": "월·화·수·목·금 10:00–20:00 · 휴게 15:00–16:30 · 휴게 전 주문 14:30, 라스트오더 19:30 / 토 정기휴무 (매주 토요일) / 일 정기휴무 (매주 일요일)",
+        "upcoming_irregular_closures": [],
+        "schedule_name": "기본"
+      },
+      "color": "#d14973"
+    },
+    {
+      "name": "잡어와묵은지",
+      "markerLabel": "잡어와묵은지",
+      "distance": 280,
+      "category": "회·해산물",
+      "kind": "회·해산물",
+      "signal": "방문자 225 · 블로그 140",
+      "address": "서울 서초구 서초대로74길 23 지하1층",
+      "menuEvidence": [
+        {
+          "display": "잡어회",
+          "source": "식객메뉴 잡어회(특)",
+          "sourceType": "대표",
+          "kind": "food",
+          "price": "78,000원"
+        },
+        {
+          "display": "런치정식",
+          "source": "런치정식",
+          "sourceType": "등록",
+          "kind": "food",
+          "price": "28,000원"
+        },
+        {
+          "display": "생대구탕",
+          "source": "생대구탕",
+          "sourceType": "등록",
+          "kind": "food",
+          "price": "30,000원"
+        }
+      ],
+      "reason": "점심 정식이나 생대구탕, 저녁에는 잡어회를 고를 때.",
+      "rationale": "런치정식 28,000원, 생대구탕 30,000원, 잡어회 특 78,000원.",
+      "searchQuery": "잡어와묵은지 강남역",
+      "naverPlaceId": "13149580",
+      "placeUrl": "https://m.place.naver.com/restaurant/13149580/home",
+      "fullAddress": "서울 서초구 서초대로74길 23 서초타운트라팰리스 지하1층",
+      "coordinates": {
+        "lat": 37.4956411,
+        "lng": 127.0270989
+      },
+      "hours": {
+        "observed_status": "곧 영업 시작 · 11:00에 영업 시작",
+        "weekly": [
+          {
+            "day": "화",
+            "businessHours": {
+              "start": "11:00",
+              "end": "22:00"
+            },
+            "breakHours": [
+              {
+                "start": "14:00",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "수",
+            "businessHours": {
+              "start": "11:00",
+              "end": "22:00"
+            },
+            "breakHours": [
+              {
+                "start": "14:00",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "목",
+            "businessHours": {
+              "start": "11:00",
+              "end": "22:00"
+            },
+            "breakHours": [
+              {
+                "start": "14:00",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "금",
+            "businessHours": {
+              "start": "11:00",
+              "end": "22:00"
+            },
+            "breakHours": [
+              {
+                "start": "14:00",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "토",
+            "businessHours": {
+              "start": "11:30",
+              "end": "21:00"
+            },
+            "breakHours": [
+              {
+                "start": "14:00",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "일",
+            "businessHours": null,
+            "breakHours": null,
+            "description": "정기휴무 (매주 일요일)",
+            "lastOrderTimes": null,
+            "showEndsNextDay": null
+          },
+          {
+            "day": "월",
+            "businessHours": {
+              "start": "11:00",
+              "end": "22:00"
+            },
+            "breakHours": [
+              {
+                "start": "14:00",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          }
+        ],
+        "weekly_display": "월·화·수·목·금 11:00–22:00 · 휴게 14:00–17:00 / 토 11:30–21:00 · 휴게 14:00–17:00 / 일 정기휴무 (매주 일요일)",
+        "upcoming_irregular_closures": [],
+        "schedule_name": "기본"
+      },
+      "color": "#ad7d22"
+    },
+    {
+      "name": "바바인디아",
+      "markerLabel": "바바인디아",
+      "distance": 350,
+      "category": "인도식",
+      "kind": "인도식",
+      "signal": "방문자 5,269 · 블로그 3,236",
+      "address": "서울 서초구 강남대로 359 2층",
+      "menuEvidence": [
+        {
+          "display": "난·커리런치",
+          "source": "런치A : 난+커리 (평일)",
+          "sourceType": "대표",
+          "kind": "food",
+          "price": "17,500원"
+        },
+        {
+          "display": "치킨마크니",
+          "source": "치킨마크니",
+          "sourceType": "대표",
+          "kind": "food",
+          "price": "20,500원"
+        },
+        {
+          "display": "치킨띠까",
+          "source": "치킨띠까",
+          "sourceType": "대표",
+          "kind": "food",
+          "price": "24,000원"
+        }
+      ],
+      "reason": "평일 점심에 난과 커리를 먹거나, 치킨띠까를 곁들일 때.",
+      "rationale": "평일 런치 A 17,500원, 치킨마크니 20,500원.",
+      "searchQuery": "바바인디아 강남역",
+      "naverPlaceId": "11858321",
+      "placeUrl": "https://m.place.naver.com/restaurant/11858321/home",
+      "fullAddress": "서울 서초구 강남대로 359 도씨에빛 2차 201,202,213호",
+      "coordinates": {
+        "lat": 37.4949661,
+        "lng": 127.0285899
+      },
+      "hours": {
+        "observed_status": "곧 영업 시작 · 11:00에 영업 시작",
+        "weekly": [
+          {
+            "day": "화",
+            "businessHours": {
+              "start": "11:00",
+              "end": "21:00"
+            },
+            "breakHours": [
+              {
+                "start": "15:00",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "수",
+            "businessHours": {
+              "start": "11:00",
+              "end": "21:00"
+            },
+            "breakHours": [
+              {
+                "start": "15:00",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "목",
+            "businessHours": {
+              "start": "11:00",
+              "end": "21:00"
+            },
+            "breakHours": [
+              {
+                "start": "15:00",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "금",
+            "businessHours": {
+              "start": "11:00",
+              "end": "21:00"
+            },
+            "breakHours": [
+              {
+                "start": "15:00",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "토",
+            "businessHours": {
+              "start": "11:00",
+              "end": "21:00"
+            },
+            "breakHours": [],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "일",
+            "businessHours": {
+              "start": "11:00",
+              "end": "21:00"
+            },
+            "breakHours": [],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "월",
+            "businessHours": {
+              "start": "11:00",
+              "end": "21:00"
+            },
+            "breakHours": [
+              {
+                "start": "15:00",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          }
+        ],
+        "weekly_display": "월·화·수·목·금 11:00–21:00 · 휴게 15:00–17:00 / 토·일 11:00–21:00",
+        "upcoming_irregular_closures": [],
+        "schedule_name": "기본"
+      },
+      "color": "#0d93a6"
+    },
+    {
+      "name": "을밀대 강남점",
+      "markerLabel": "을밀대",
+      "distance": 390,
+      "category": "평양냉면",
+      "kind": "평양냉면",
+      "signal": "방문자 1,317 · 블로그 1,730",
+      "address": "서울 강남구 테헤란로4길 46 B-147~149호",
+      "menuEvidence": [
+        {
+          "display": "물냉면",
+          "source": "물냉면",
+          "sourceType": "대표",
+          "kind": "food",
+          "price": "16,000원"
+        },
+        {
+          "display": "녹두전",
+          "source": "녹두전",
+          "sourceType": "대표",
+          "kind": "food",
+          "price": "13,500원"
+        },
+        {
+          "display": "만둣국",
+          "source": "만둣국",
+          "sourceType": "등록",
+          "kind": "food",
+          "price": "14,000원"
+        }
+      ],
+      "reason": "물냉면에 녹두전을 곁들이거나 따뜻한 만둣국을 먹을 때.",
+      "rationale": "물냉면 16,000원, 녹두전 13,500원, 만둣국 14,000원.",
+      "searchQuery": "을밀대 강남점",
+      "naverPlaceId": "13455431",
+      "placeUrl": "https://m.place.naver.com/restaurant/13455431/home",
+      "fullAddress": "서울 강남구 테헤란로4길 46 쌍용플래티넘밸류 B-147,148,149호",
+      "coordinates": {
+        "lat": 37.495262,
+        "lng": 127.030623
+      },
+      "hours": {
+        "observed_status": "곧 영업 시작 · 11:00에 영업 시작",
+        "weekly": [
+          {
+            "day": "화",
+            "businessHours": {
+              "start": "11:00",
+              "end": "21:30"
+            },
+            "breakHours": [],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "type": "영업시간",
+                "time": "21:00"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "day": "수",
+            "businessHours": {
+              "start": "11:00",
+              "end": "21:30"
+            },
+            "breakHours": [],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "type": "영업시간",
+                "time": "21:00"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "day": "목",
+            "businessHours": {
+              "start": "11:00",
+              "end": "21:30"
+            },
+            "breakHours": [],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "type": "영업시간",
+                "time": "21:00"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "day": "금",
+            "businessHours": {
+              "start": "11:00",
+              "end": "21:30"
+            },
+            "breakHours": [],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "type": "영업시간",
+                "time": "21:00"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "day": "토",
+            "businessHours": {
+              "start": "11:00",
+              "end": "21:30"
+            },
+            "breakHours": [],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "type": "영업시간",
+                "time": "21:00"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "day": "일",
+            "businessHours": {
+              "start": "11:00",
+              "end": "21:30"
+            },
+            "breakHours": [],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "type": "영업시간",
+                "time": "21:00"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "day": "월",
+            "businessHours": {
+              "start": "11:00",
+              "end": "21:30"
+            },
+            "breakHours": [],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "type": "영업시간",
+                "time": "21:00"
+              }
+            ],
+            "showEndsNextDay": false
+          }
+        ],
+        "weekly_display": "월·화·수·목·금·토·일 11:00–21:30 · 라스트오더 21:00",
+        "upcoming_irregular_closures": [],
+        "schedule_name": "기본"
+      },
+      "color": "#64748b"
+    },
+    {
+      "name": "아방궁",
+      "markerLabel": "아방궁",
+      "distance": 460,
+      "category": "중식",
+      "kind": "중식",
+      "signal": "방문자 3,104 · 블로그 718",
+      "address": "서울 강남구 역삼로1길 18 2층",
+      "menuEvidence": [
+        {
+          "display": "B코스",
+          "source": "아방궁 b코스 (3인 이상)",
+          "sourceType": "대표",
+          "kind": "food",
+          "price": "25,000원"
+        },
+        {
+          "display": "강남짜장",
+          "source": "강남짜장",
+          "sourceType": "등록",
+          "kind": "food",
+          "price": "9,000원"
+        },
+        {
+          "display": "강남짬뽕",
+          "source": "강남짬뽕",
+          "sourceType": "등록",
+          "kind": "food",
+          "price": "10,000원"
+        }
+      ],
+      "reason": "짜장·짬뽕 단품부터 세 명 이상 코스까지, 중식 모임을 잡을 때.",
+      "rationale": "강남짜장 9,000원, 강남짬뽕 10,000원. B코스 25,000원(3인 이상).",
+      "searchQuery": "아방궁 강남역",
+      "naverPlaceId": "35553533",
+      "placeUrl": "https://m.place.naver.com/restaurant/35553533/home",
+      "fullAddress": "서울 강남구 역삼로1길 18 2층",
+      "coordinates": {
+        "lat": 37.4944692,
+        "lng": 127.0305983
+      },
+      "hours": {
+        "observed_status": "24시간 영업",
+        "weekly": [
+          {
+            "day": "화",
+            "businessHours": {
+              "start": "00:00",
+              "end": "24:00"
+            },
+            "breakHours": null,
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "수",
+            "businessHours": {
+              "start": "00:00",
+              "end": "24:00"
+            },
+            "breakHours": null,
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "목",
+            "businessHours": {
+              "start": "00:00",
+              "end": "24:00"
+            },
+            "breakHours": null,
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "금",
+            "businessHours": {
+              "start": "00:00",
+              "end": "24:00"
+            },
+            "breakHours": null,
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "토",
+            "businessHours": {
+              "start": "00:00",
+              "end": "24:00"
+            },
+            "breakHours": null,
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "일",
+            "businessHours": {
+              "start": "00:00",
+              "end": "21:00"
+            },
+            "breakHours": null,
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "day": "월",
+            "businessHours": {
+              "start": "00:00",
+              "end": "24:00"
+            },
+            "breakHours": null,
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          }
+        ],
+        "weekly_display": "월·화·수·목·금·토 00:00–24:00 / 일 00:00–21:00",
+        "upcoming_irregular_closures": [],
+        "schedule_name": "기본"
+      },
+      "color": "#b45309"
+    }
+  ],
+  "bohe": [
+    {
+      "name": "스시산원 반주헌",
+      "markerLabel": "반주헌",
+      "distance": 120,
+      "category": "일식",
+      "kind": "일식",
+      "signal": "방문자 2,730 · 블로그 770",
+      "address": "서울 강남구 테헤란로4길 6 지하2층",
+      "menuEvidence": [
+        {
+          "display": "온우동·초밥",
+          "source": "[런치] 온우동+스시5종",
+          "sourceType": "대표",
+          "kind": "food",
+          "price": "24,000원"
+        },
+        {
+          "display": "카이센동",
+          "source": "[런치] 반주헌류 스페셜 카이센동",
+          "sourceType": "대표",
+          "kind": "food",
+          "price": "38,000원"
+        },
+        {
+          "display": "숙성사시미",
+          "source": "[디너] 숙성사시미 2인",
+          "sourceType": "대표",
+          "kind": "food",
+          "price": "50,000원"
+        }
+      ],
+      "reason": "보헤가 저장한 일식집. 점심엔 카이센동, 저녁엔 숙성사시미를 고를 수 있습니다.",
+      "rationale": "온우동·초밥 정식 24,000원, 스페셜 카이센동 38,000원.",
+      "searchQuery": "스시산원 반주헌",
+      "naverPlaceId": "1219317289",
+      "placeUrl": "https://m.place.naver.com/restaurant/1219317289/home",
+      "fullAddress": "서울 강남구 테헤란로4길 6 센트럴푸르지오시티 지하2층 224호",
+      "coordinates": {
+        "lat": 37.4977508,
+        "lng": 127.0293433
+      },
+      "hours": {
+        "observed_status": "영업 전 · 11:30에 영업 시작",
+        "observed_at_kst": "2026-12-01T10:56:10+09:00",
+        "weekly": [
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "화",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:30",
+              "end": "24:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "14:30",
+                "end": "17:30"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "23:00"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "수",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:30",
+              "end": "24:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "14:30",
+                "end": "17:30"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "23:00"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "목",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:30",
+              "end": "24:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "14:30",
+                "end": "17:30"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "23:00"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "금",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:30",
+              "end": "24:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "14:30",
+                "end": "17:30"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "23:00"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "토",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:30",
+              "end": "23:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "14:30",
+                "end": "17:30"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "22:00"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "일",
+            "businessHours": null,
+            "breakHours": null,
+            "description": "정기휴무 (매주 일요일)",
+            "lastOrderTimes": null,
+            "showEndsNextDay": null
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "월",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:30",
+              "end": "24:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "14:30",
+                "end": "17:30"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "23:00"
+              }
+            ],
+            "showEndsNextDay": false
+          }
+        ],
+        "upcoming_irregular_closures": []
+      },
+      "savedSource": "https://www.instagram.com/p/ChgyoA7BWkW/",
+      "color": "#2365cc"
+    },
+    {
+      "name": "도키메이테",
+      "markerLabel": "도키메이테",
+      "distance": 130,
+      "category": "초밥",
+      "kind": "초밥",
+      "signal": "방문자 417 · 블로그 347",
+      "address": "서울 강남구 테헤란로4길 6 지하1층",
+      "menuEvidence": [
+        {
+          "display": "런치오마카세",
+          "source": "런치 스시 오마카세",
+          "sourceType": "대표",
+          "kind": "food",
+          "price": "65,000원"
+        },
+        {
+          "display": "디너오마카세",
+          "source": "디너 스시 오마카세",
+          "sourceType": "대표",
+          "kind": "food",
+          "price": "110,000원"
+        }
+      ],
+      "reason": "보헤가 저장한 스시집. 점심과 저녁 오마카세 중 고를 수 있습니다.",
+      "rationale": "점심 오마카세 65,000원, 저녁 오마카세 110,000원.",
+      "searchQuery": "도키메이테",
+      "naverPlaceId": "1367890809",
+      "placeUrl": "https://m.place.naver.com/restaurant/1367890809/home",
+      "fullAddress": "서울 강남구 테헤란로4길 6 지하1층 B120호",
+      "coordinates": {
+        "lat": 37.4976709,
+        "lng": 127.029341
+      },
+      "hours": {
+        "observed_status": "영업 전 · 11:30에 영업 시작",
+        "observed_at_kst": "2026-12-01T10:56:10+09:00",
+        "weekly": [
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "화",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:30",
+              "end": "21:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "16:00",
+                "end": "18:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "20:30"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "수",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:30",
+              "end": "21:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "16:00",
+                "end": "18:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "20:30"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "목",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:30",
+              "end": "21:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "16:00",
+                "end": "18:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "20:30"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "금",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:30",
+              "end": "21:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "16:00",
+                "end": "18:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "20:30"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "토",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:30",
+              "end": "21:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "16:00",
+                "end": "18:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "20:30"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "일",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:30",
+              "end": "21:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "16:00",
+                "end": "18:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "20:30"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "월",
+            "businessHours": null,
+            "breakHours": null,
+            "description": "정기휴무 (매주 월요일)",
+            "lastOrderTimes": null,
+            "showEndsNextDay": null
+          }
+        ],
+        "upcoming_irregular_closures": []
+      },
+      "savedSource": "https://www.instagram.com/p/CgV5ByULRK8/",
+      "color": "#dc6b35"
+    },
+    {
+      "name": "왓쇼이켄",
+      "markerLabel": "왓쇼이켄",
+      "distance": 390,
+      "category": "면 식사",
+      "kind": "면 식사",
+      "signal": "방문자 2,293 · 블로그 888",
+      "address": "서울 강남구 테헤란로4길 46 B1",
+      "menuEvidence": [
+        {
+          "display": "미소라멘",
+          "source": "미소 라멘",
+          "sourceType": "등록",
+          "kind": "food",
+          "price": "10,500원"
+        },
+        {
+          "display": "쇼유라멘",
+          "source": "쇼유 라멘",
+          "sourceType": "등록",
+          "kind": "food",
+          "price": "10,000원"
+        },
+        {
+          "display": "교카이돈코츠",
+          "source": "교카이 돈코츠라멘",
+          "sourceType": "등록",
+          "kind": "food",
+          "price": "11,000원"
+        },
+        {
+          "display": "아까라멘",
+          "source": "아까 라멘",
+          "sourceType": "등록",
+          "kind": "food",
+          "price": "10,000원"
+        }
+      ],
+      "reason": "보헤가 저장한 라멘집. 간장·미소·돈코츠 국물 중 고를 수 있습니다.",
+      "rationale": "쇼유라멘 10,000원, 미소라멘 10,500원.",
+      "searchQuery": "왓쇼이켄",
+      "naverPlaceId": "38643764",
+      "placeUrl": "https://m.place.naver.com/restaurant/38643764/home",
+      "fullAddress": "서울 강남구 테헤란로4길 46 쌍용플래티넘밸류 B1 120호",
+      "coordinates": {
+        "lat": 37.4951166,
+        "lng": 127.0303103
+      },
+      "hours": {
+        "observed_status": "곧 영업 시작 · 11:00에 영업 시작",
+        "observed_at_kst": "2026-12-01T10:56:10+09:00",
+        "weekly": [
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "화",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:00",
+              "end": "20:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "14:30",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "19:30"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "수",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:00",
+              "end": "20:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "14:30",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "19:30"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "목",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:00",
+              "end": "20:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "14:30",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "19:30"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "금",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:00",
+              "end": "20:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "14:30",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "19:30"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "토",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:00",
+              "end": "14:30"
+            },
+            "breakHours": [],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "14:00"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "일",
+            "businessHours": null,
+            "breakHours": null,
+            "description": "정기휴무 (매주 일요일)",
+            "lastOrderTimes": null,
+            "showEndsNextDay": null
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "월",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:00",
+              "end": "20:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "14:30",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "19:30"
+              }
+            ],
+            "showEndsNextDay": false
+          }
+        ],
+        "upcoming_irregular_closures": []
+      },
+      "savedSource": "https://www.instagram.com/p/CuEvul5Rddb/",
+      "color": "#168b72"
+    },
+    {
+      "name": "동화고옥 The ROOM 강남점",
+      "markerLabel": "동화고옥",
+      "distance": 440,
+      "category": "한식",
+      "kind": "한식",
+      "signal": "방문자 292 · 블로그 1,057",
+      "address": "서울 강남구 테헤란로 129 B2",
+      "menuEvidence": [
+        {
+          "display": "금란갈비코스",
+          "source": "금란(錦蘭) 갈비 코스(점심/저녁)",
+          "sourceType": "대표",
+          "kind": "food",
+          "price": "99,000원"
+        },
+        {
+          "display": "불고기솥밥",
+          "source": "언양식 불고기 솥밥 특선(평일 점심)",
+          "sourceType": "대표",
+          "kind": "food",
+          "price": "39,000원"
+        }
+      ],
+      "reason": "보헤가 저장한 한식집. 갈비 코스나 평일 점심 솥밥을 고를 때.",
+      "rationale": "금란 갈비 코스 99,000원, 평일 점심 불고기 솥밥 특선 39,000원.",
+      "searchQuery": "동화고옥 The ROOM 강남점",
+      "naverPlaceId": "1825366493",
+      "placeUrl": "https://m.place.naver.com/restaurant/1825366493/home",
+      "fullAddress": "서울 강남구 테헤란로 129 B2 동화고옥 The ROOM 강남점",
+      "coordinates": {
+        "lat": 37.4999326,
+        "lng": 127.0323679
+      },
+      "hours": {
+        "observed_status": "영업 전 · 11:30에 영업 시작",
+        "observed_at_kst": "2026-12-01T10:56:11+09:00",
+        "weekly": [
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "화",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:30",
+              "end": "22:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "15:00",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "21:00"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "수",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:30",
+              "end": "22:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "15:00",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "21:00"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "목",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:30",
+              "end": "22:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "15:00",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "21:00"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "금",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:30",
+              "end": "22:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "15:00",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "21:00"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "토",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:30",
+              "end": "22:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "15:00",
+                "end": "17:30"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "21:00"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "일",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:30",
+              "end": "22:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "15:00",
+                "end": "17:30"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "21:00"
+              }
+            ],
+            "showEndsNextDay": false
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "월",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "11:30",
+              "end": "22:00"
+            },
+            "breakHours": [
+              {
+                "__typename": "StartEndTime",
+                "start": "15:00",
+                "end": "17:00"
+              }
+            ],
+            "description": null,
+            "lastOrderTimes": [
+              {
+                "__typename": "LastOrderTimes",
+                "type": "영업시간",
+                "time": "21:00"
+              }
+            ],
+            "showEndsNextDay": false
+          }
+        ],
+        "upcoming_irregular_closures": []
+      },
+      "savedSource": "https://www.instagram.com/p/CqOzsJVBgk0/",
+      "color": "#8b5cf6"
+    },
+    {
+      "name": "나에코",
+      "markerLabel": "나에코",
+      "distance": 490,
+      "category": "일식",
+      "kind": "일식",
+      "signal": "방문자 1,264 · 블로그 517",
+      "address": "서울 서초구 서초대로75길 45 1층",
+      "menuEvidence": [
+        {
+          "display": "고등어봉초밥",
+          "source": "고등어봉초밥",
+          "sourceType": "대표",
+          "kind": "food",
+          "price": "27,000원"
+        },
+        {
+          "display": "토마토스키야끼",
+          "source": "한우차돌토마토스키야끼",
+          "sourceType": "등록",
+          "kind": "food",
+          "price": "36,000원"
+        }
+      ],
+      "reason": "보헤가 저장한 서초 쪽 일식집. 초밥과 스키야끼를 나누는 저녁에 어울립니다.",
+      "rationale": "고등어봉초밥 27,000원, 한우차돌 토마토스키야끼 36,000원.",
+      "searchQuery": "나에코",
+      "naverPlaceId": "1115767815",
+      "placeUrl": "https://m.place.naver.com/restaurant/1115767815/home",
+      "fullAddress": "서울 서초구 서초대로75길 45 1층 (나에코지점)",
+      "coordinates": {
+        "lat": 37.5015085,
+        "lng": 127.0245677
+      },
+      "hours": {
+        "observed_status": "영업 전 · 16:30에 영업 시작",
+        "observed_at_kst": "2026-12-01T10:56:11+09:00",
+        "weekly": [
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "화",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "16:30",
+              "end": "01:00"
+            },
+            "breakHours": [],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": true
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "수",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "16:30",
+              "end": "01:00"
+            },
+            "breakHours": [],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": true
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "목",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "16:30",
+              "end": "01:00"
+            },
+            "breakHours": [],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": true
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "금",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "16:30",
+              "end": "02:00"
+            },
+            "breakHours": [],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": true
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "토",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "16:00",
+              "end": "02:00"
+            },
+            "breakHours": [],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": true
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "일",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "16:00",
+              "end": "24:00"
+            },
+            "breakHours": [],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": false
+          },
+          {
+            "__typename": "WorkingHoursInfo",
+            "day": "월",
+            "businessHours": {
+              "__typename": "StartEndTime",
+              "start": "16:30",
+              "end": "01:00"
+            },
+            "breakHours": [],
+            "description": null,
+            "lastOrderTimes": null,
+            "showEndsNextDay": true
+          }
+        ],
+        "upcoming_irregular_closures": []
+      },
+      "savedSource": "https://www.instagram.com/p/ChCt1Cyhfw1/",
+      "color": "#d14973"
+    }
+  ],
+  "originEvidence": {
+    "name": "강남역 2호선",
+    "coordinates": {
+      "latitude": 37.49808633653005,
+      "longitude": 127.02800140627488
+    },
+    "url": "http://place.map.kakao.com/21160803"
+  }
+}
