@@ -3,6 +3,11 @@
   "siteBase": "/bovis-visuals/",
   "guides": [
     {
+      "slug": "gangnam-2026-12-01",
+      "data": "data/restaurant-guides/gangnam-2026-12-01.json",
+      "output": "2026-12-01-gangnam-station-restaurants/index.html"
+    },
+    {
       "slug": "hakdong-2026-11-24",
       "data": "data/restaurant-guides/hakdong-2026-11-24.json",
       "output": "2026-11-24-hakdong-restaurants/index.html"
