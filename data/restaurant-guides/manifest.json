@@ -3,6 +3,11 @@
   "siteBase": "/bovis-visuals/",
   "guides": [
     {
+      "slug": "jangchung-2026-12-27",
+      "data": "data/restaurant-guides/jangchung-2026-12-27.json",
+      "output": "2026-12-27-jangchung-arena-restaurants/index.html"
+    },
+    {
       "slug": "gangnam-2026-12-01",
       "data": "data/restaurant-guides/gangnam-2026-12-01.json",
       "output": "2026-12-01-gangnam-station-restaurants/index.html"
