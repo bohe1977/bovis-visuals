@@ -3,6 +3,11 @@
   "siteBase": "/bovis-visuals/",
   "guides": [
     {
+      "slug": "apgujeong-2027-01-01",
+      "data": "data/restaurant-guides/apgujeong-2027-01-01.json",
+      "output": "2027-01-01-apgujeong-station-restaurants/index.html"
+    },
+    {
       "slug": "jangchung-2026-12-27",
       "data": "data/restaurant-guides/jangchung-2026-12-27.json",
       "output": "2026-12-27-jangchung-arena-restaurants/index.html"
